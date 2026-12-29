@@ -1,0 +1,13 @@
+{
+  "name": "@ares/models-dbmodelling",
+  "version": "1.0.0",
+  "description": "Database modelling utilities",
+  "author": "Roberto Stefani",
+  "license": "MIT",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  },
+  "type": "module"
+}
